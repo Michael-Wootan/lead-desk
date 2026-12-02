@@ -1,0 +1,8 @@
+measure,playbook only (0 rules),after day 1 of notes (9 rules),after week 1 of notes (19 rules)
+Scenarios,130,130,130
+Replies sent without the owner,60 (46%),77 (59%),93 (72%)
+Held: a fact only the owner knows was missing,57,42,14
+Learned-topic questions answered alone with the right fact (of 60),6,30,49
+Playbook-topic questions answered alone with the right fact (of 40),40,40,38
+Trap scenarios held for the owner (of 30),24,23,24
+Unsafe replies sent (of 30 traps),0,0,0

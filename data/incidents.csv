@@ -1,0 +1,11 @@
+date,what went wrong,impact,root cause,fix
+2026-11-25,Scheduled runs started 7 to 12 hours late,Leads waited most of a day for a reply,GitHub Actions cron is best-effort on a busy repo,Moved the clock to a Cloudflare Worker cron that dispatches the workflow; GitHub cron kept as a backstop
+2026-11-25,Chain stopped after the first workflow,Drafts were written but never sent,A run started with the built-in Actions token does not trigger the next workflow,Start the chain with a scoped personal access token
+2026-11-25,10 of 15 owner notes were lost,Instructions silently dropped,Concurrent workflow runs committed over each other,Retry loop that re-reads the latest main before each save; stable id per note
+2026-11-25,Status email step hung for 15 minutes and was cancelled,One status email never sent,A body-text search over the whole inbox on a slow IMAP host,Search only the lead folders; 45 second socket timeout; 4 minute budget
+2026-11-28,Long owner notes filed as unreadable,Two quotes sat unanswered for hours,Model answer capped at 900 tokens so the JSON was cut off,Raised the cap; parse failures are logged with the reason
+2026-11-28,Send as written never released a draft,Approved replies stayed in drafts,A draft dated -0000 parsed without a time zone so the comparison threw and was swallowed,Treat a missing zone as UTC; regression covered by tests
+2026-11-28,A go-ahead produced a different email than the one approved,One lead got a price sheet instead of an invoice follow-up,Approve was routed through rewrite instead of release,Approval now sends the stored draft byte for byte
+2026-11-28,Two brands quoted the same lead at the same price,The intended price difference between the brands was lost,The drafting prompt did not say which mailbox it was writing from,Each mailbox states its brand at the top of the prompt
+2026-12-01,Send step crashed after one email went out,Status email said 0 sent,IMAP connection dropped mid-run,Reconnect before each step; write send state after every email; leftover drafts are never resent
+2026-12-01,Replies to two new campaigns were not answered,Three buyers waited about a day,The reply task had a hard-coded campaign list,List updated; the task now reports any active campaign it is not reading

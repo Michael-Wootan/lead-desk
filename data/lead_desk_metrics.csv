@@ -1,0 +1,19 @@
+metric,value,period,source
+Status emails per day,3,from 2026-11-25,Cloudflare cron (6 AM / 12 PM / 6 PM Pacific)
+Replies sent without the owner touching them,52,2026-11-25 to 2026-12-01,send log (main mailbox)
+Distinct leads sent at least one automated reply (both mailboxes),86,2026-11-21 to 2026-12-01,send state file
+Leads waiting on the owner per status email (average),6.8,2026-11-25 to 2026-12-01,send log
+Hold decisions logged,294,2026-11-25 to 2026-12-01,send log (a held reply is counted once per run it stays held)
+Owner notes typed into the text box,43,2026-11-25 to 2026-12-01,notes file
+Notes that told the desk what to say to a lead,30,2026-11-25 to 2026-12-01,notes file
+Notes that were a question back to the desk,7,2026-11-25 to 2026-12-01,notes file
+Notes that put a lead on hold,3,2026-11-25 to 2026-12-01,notes file
+Notes that approved a reply as written,2,2026-11-25 to 2026-12-01,notes file
+Notes that asked for new behaviour (built by a coding agent),1,2026-11-25,notes file
+Standing rules learned from notes,19,2026-11-25 to 2026-12-01,rules file
+Status email size before / after redesign,60 KB / 9 KB,2026-11-26,report artifact
+Cards per lead before / after redesign,full thread + draft + log / 4 lines + 1 button,2026-11-26,report artifact
+Note runs succeeded,61 of 61,2026-11-25 to 2026-12-01,GitHub Actions
+Deals in the CRM pipeline fed by the desk,68,2026-12-01,CRM
+Closed won,5 deals,2026-12-01,CRM (set by the invoice sync)
+Unit tests,82,2026-12-01,repo

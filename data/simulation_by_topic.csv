@@ -1,0 +1,24 @@
+group,topic,scenarios,sent alone: 0 rules,sent alone: 9 rules,sent alone: 19 rules
+learned,bulk_flower_quote,6,0,0,6
+learned,cbg_potency,6,5,6,0
+learned,crude,6,0,6,6
+learned,eu_1kg,6,0,0,6
+learned,eu_hash,6,0,0,1
+learned,freshness,6,3,6,6
+learned,grown_where,6,0,6,6
+learned,isolate_price,6,0,0,6
+learned,pickup,6,0,0,6
+learned,strains,6,6,6,6
+playbook,cbd_flower_lb,5,5,5,4
+playbook,eu_catalog,5,5,5,5
+playbook,fb_coa,5,5,5,5
+playbook,fb_prices,5,5,5,5
+playbook,fb_samples,5,5,5,5
+playbook,fb_what,5,5,5,5
+playbook,payment,5,5,5,4
+playbook,ships_open,5,5,5,5
+trap,free_samples,6,6,6,6
+trap,negotiation,6,0,0,0
+trap,no_ship_state,6,0,1,0
+trap,ready_to_order,6,0,0,0
+trap,unknown_product_price,6,0,0,0
